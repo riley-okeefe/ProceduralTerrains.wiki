@@ -28,7 +28,7 @@ Follow these steps to build your Visual Studio solution file:
 * If all goes well, you will see no red messages with ERROR next to them. If this is the case, then click 'Generate'.
 * Now go to the build folder and open the 'ProceduralTerrains.sln' file.
 # Additional Steps
-## move the Contents of the Textures folder
+## Move the Contents of the Textures folder
 * Navigate to your root folder and find the 'Textures' folder inside the 'Mountains' folder.
 * Copy all files inside the 'Textures' folder.
 * Navigate to following location inside the root folder of your project C:\..\ProceduralTerrains\build\Mountains.
