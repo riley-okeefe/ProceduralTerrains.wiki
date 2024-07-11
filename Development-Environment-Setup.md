@@ -10,7 +10,7 @@
 > *  You should now be good to go for this portion!  
 * Install [Git](https://git-scm.com/downloads): This is the version control we will use to clone the repository to your local machine.
 ## Required Libraries
-*NOTE*: The required libraries are already contained in this repository so there is no need action needed for this portion, this is just for reference.
+**NOTE**: The required libraries are already contained in this repository so there is no need action needed for this portion, this is just for reference.
 * [Eigen](https://eigen.tuxfamily.org/index.php?title=Main_Page)
 * [GLFW](https://www.glfw.org/)
 * [GLEW](https://glew.sourceforge.net/)
@@ -33,4 +33,4 @@ Follow these steps to build your Visual Studio solution file:
 * Copy all files inside the 'Textures' folder.
 * Navigate to following location inside the root folder of your project C:\..\ProceduralTerrains\build\Mountains.
 * Paste the contents of the textures folder inside the previously mentioned location.
-**NOTE** This prevents errors related to the shaders not being able to find certain files.
+* **NOTE**: This prevents errors related to the shaders not being able to find certain files.
