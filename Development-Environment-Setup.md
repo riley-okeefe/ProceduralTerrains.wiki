@@ -17,5 +17,20 @@
 * [OpenCV](https://opencv.org/)
 # Clone the Repository
 Navigate to the destination folder on your local machine and open the folder with 'Git Bash'. Next you will want to run the following command:
-* `git clone https://github.com/riley-okeefe/Procedural-Terrains/` 
-# Miscellaneous Steps
+* `git clone https://github.com/riley-okeefe/Procedural-Terrains` 
+# Building with Visual Studio
+Follow these steps to build your Visual Studio solution file:
+* Open up the Windows start menu and search for 'CMake', then open up the application.
+* In the 'Where is the source' field click on 'Browse Source' and open up the source folder (in this case it would be the 'ProceduralTerrains' folder containing the code).
+*  Create a folder called 'build' within the root of the source code folder.
+* In the 'Where to build the binaries' field click on 'Browse Build' and get the location of the previously created 'build' folder. 
+* Click 'Configure' and a pop-up will ask if you want to create the directory. Say yes, and then another pop-up will appear asking to specify the generator. Pick **Visual Studio 17 2022**. Leave the default selection to 'Use native compilers' and click 'Finish'.
+* If all goes well, you will see no red messages with ERROR next to them. If this is the case, then click 'Generate'.
+* Now go to the build folder and open the 'ProceduralTerrains.sln' file.
+# Additional Steps
+## move the Contents of the Textures folder
+* Navigate to your root folder and find the 'Textures' folder inside the 'Mountains' folder.
+* Copy all files inside the 'Textures' folder.
+* Navigate to following location inside the root folder of your project C:\..\ProceduralTerrains\build\Mountains.
+* Paste the contents of the textures folder inside the previously mentioned location.
+**NOTE** This prevents errors related to the shaders not being able to find certain files.
