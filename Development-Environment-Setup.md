@@ -10,7 +10,7 @@
 > *  You should now be good to go for this portion!  
 * Install [Git](https://git-scm.com/downloads): This is the version control we will use to clone the repository to your local machine.
 ## Required Libraries
-**NOTE**: The required libraries are already contained in this repository so there is no need action needed for this portion, this is just for reference.
+**NOTE**: The required libraries are already contained in this repository so there is no action needed for this portion, this is just for reference.
 * [Eigen](https://eigen.tuxfamily.org/index.php?title=Main_Page)
 * [GLFW](https://www.glfw.org/)
 * [GLEW](https://glew.sourceforge.net/)
